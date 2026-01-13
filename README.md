@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @jtimmermans777
+- 👋 Hi, I’m Jack!
 - 👀 I’m interested in machine learning.
 - 🌱 I’m currently learning javascript and deep learning.
 
